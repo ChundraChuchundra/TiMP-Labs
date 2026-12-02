@@ -4,3 +4,7 @@ Lab-worls for TiMP
 Сборка осуществляется в каждой папке через make. Запуск:
 ./alpha
 ./table
+Лабораторная работа 2: папки modAlphaCipher-plus и modTableCipher-plus
+Сборка осуществляется в каждой папке через make. Запуск:
+./alpha-plus
+./table-plus
