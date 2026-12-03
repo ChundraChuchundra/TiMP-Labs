@@ -9,6 +9,13 @@ modAlphaCipher::modAlphaCipher(const std::wstring& skey)
         alphaNum[numAlpha[i]] = i;
     }
     key = convert(getValidKey(skey));
+    
+    int n = 0;
+    for (auto e : key) {
+    if (e == 0) n++;
+    }
+    if (2 * n > key.size())
+        throw cipher_error("Weak key");
 }
 
 inline std::vector<int> modAlphaCipher::convert(const std::wstring& s)

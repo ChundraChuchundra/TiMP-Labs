@@ -1,13 +1,16 @@
 CXX      = g++
 CXXFLAGS = -std=c++17 -Wall -Wextra
-TARGET   = alpha-plus
-SRCS     = main.cpp modAlphaCipher.cpp
+TARGET   = alpha-test
+SRCS     = main.cpp testAlphaCipher.cpp modAlphaCipher.cpp
 
 all: $(TARGET)
 
 $(TARGET): $(SRCS) modAlphaCipher.h
-	$(CXX) $(CXXFLAGS) $(SRCS) -o $(TARGET)
-	
+	$(CXX) $(CXXFLAGS) $(SRCS) -lUnitTest++ -o $(TARGET)
+
+run: $(TARGET)
+	./$(TARGET)
+
 clean:
 	rm -f $(TARGET)
 
