@@ -12,3 +12,5 @@ Lab-worls for TiMP
 Сборка осуществляется в каждой папке через make. Запуск:
 ./alpha-tests
 ./table-tests
+Лабораторная работа 4: папка lab-4 (папки modAlphaCipher-dox и modTableCipher-dox)
+В каждой папке следует выполнить команду doxygen
